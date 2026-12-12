@@ -34,9 +34,9 @@ jobs:
 
       - name: Sync Capacitor
         run: npx cap sync android
-        
-       - name: restore Novin Absar app icon
-         run: python3 scripts/restore-icon.py
+
+      - name: Restore Novin Absar app icon
+        run: python3 scripts/restore-icon.py
 
       - name: Build APK
         run: |
