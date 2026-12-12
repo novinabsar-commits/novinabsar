@@ -1,0 +1,21 @@
+{
+  "appId": "ir.novinabsar.app",
+  "appName": "نوین آبسار",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0f3d2e"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 900,
+      "backgroundColor": "#0f3d2e",
+      "androidScaleType": "CENTER_INSIDE",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0f3d2e",
+      "overlaysWebView": false
+    }
+  }
+}

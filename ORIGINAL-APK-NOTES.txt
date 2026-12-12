@@ -1,0 +1,1 @@
+APK اصلی: appId=ir.novinabsar.app; appName=نوین آبسار; Capacitor; server=https://novinabsar.ir/?source=app; background=#0f3d2e

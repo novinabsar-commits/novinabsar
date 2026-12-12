@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f3d2e"><title>نوین آبسار</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px 18px;background:radial-gradient(circle at 50% 20%,#ffffff18,transparent 35%),linear-gradient(145deg,#164c3b,#0b2d23 76%);color:white;font-family:Tahoma,Arial,sans-serif}
+main{width:min(100%,440px);text-align:center}.brand{width:156px;height:156px;margin:0 auto 22px;display:grid;place-items:center;border-radius:30px;background:#ffffff12;border:1px solid #ffffff25;box-shadow:0 18px 48px #061b1555}
+.brand img{width:132px;height:132px;object-fit:contain}h1{font-size:clamp(25px,7vw,32px);margin:0 0 10px}.sub{margin:0 auto 26px;color:#d7e8df;font-size:15px;line-height:1.9}.prompt{margin:0 0 14px;color:#e7f2ec;font-size:14px}.languages{display:grid;gap:12px}
+button{width:100%;padding:15px 18px;border:1px solid #ffffff3d;border-radius:15px;background:#ffffff12;color:white;font:700 17px Tahoma,Arial,sans-serif;display:flex;align-items:center;justify-content:center;gap:12px}
+button.primary{background:#fff;color:#0f3d2e;border-color:#fff}.flag{font-size:22px}.note{min-height:20px;margin-top:16px;color:#b8d7c7;font-size:12px}footer{margin-top:24px;color:#a9c5b7;font-size:11px}
+</style></head><body><main>
+<div class="brand"><img src="https://novinabsar.ir/logo-white.png" alt="لوگوی نوین آبسار" onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('beforeend','<b>نوین آبسار</b>')"></div>
+<h1 id="welcome">به نوین آبسار خوش آمدید</h1>
+<p class="sub" id="subtitle">فروشگاه تخصصی لوله، اتصالات و تجهیزات آبیاری</p>
+<p class="prompt" id="prompt">برای ورود به فروشگاه، زبان خود را انتخاب کنید</p>
+<div class="languages">
+<button id="fa" class="primary" onclick="enterStore('fa')"><span class="flag">🇮🇷</span> فارسی</button>
+<button id="en" onclick="enterStore('en')"><span class="flag">🇬🇧</span> English</button>
+<button id="ar" onclick="enterStore('ar')"><span class="flag">🇸🇦</span> العربية</button>
+</div><div class="note" id="note">زبان انتخابی شما ذخیره می‌شود.</div><footer>NOVIN ABSAR · novinabsar.ir</footer>
+</main><script>
+const stores={fa:"https://novinabsar.ir/shop/",en:"https://novinabsar.ir/en/shop/",ar:"https://novinabsar.ir/ar/shop/"};
+const copy={
+fa:["به نوین آبسار خوش آمدید","فروشگاه تخصصی لوله، اتصالات و تجهیزات آبیاری","برای ورود به فروشگاه، زبان خود را انتخاب کنید","زبان انتخابی شما ذخیره می‌شود."],
+en:["Welcome to Novin Absar","Pipes, fittings and irrigation equipment store","Choose your language to enter the store","Your language choice will be saved."],
+ar:["مرحباً بكم في نوين أبسار","متجر الأنابيب والوصلات ومعدات الري","اختر لغتك للدخول إلى المتجر","سيتم حفظ اللغة التي تختارها."]};
+function enterStore(lang){localStorage.setItem("novinabsar-language",lang);location.href=stores[lang];}
+const saved=localStorage.getItem("novinabsar-language");
+if(saved&&stores[saved]){location.replace(stores[saved]);}
+</script></body></html>
